@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { hasDust, isFullHolder, isZeroHold, shareValue } from "./floor";
+import { shareValue } from "./floor";
+import { hasDust, isFullHolder, isZeroHold } from "./floor.hold";
 
 describe("hold flags", () => {
   it("keeps remainder and distinguishes full from zero", () => {
