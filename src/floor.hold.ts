@@ -1,4 +1,11 @@
-/** True when the holder owns the full supply. Not an RWA index. */
+/**
+ * Holder flags on top of the floor engine.
+ * Not an RWA index and not a market read.
+ */
+
+import { shareValue } from "./floor";
+
+/** True when the holder owns the full supply. */
 export function isFullHolder(held: bigint, supply: bigint): boolean {
   const row = shareValue(1n, held, supply);
   return row.ok && held === supply && held > 0n;
